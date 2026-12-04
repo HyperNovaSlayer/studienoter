@@ -1,5 +1,5 @@
 // Studienoter – offline-kopi. Skift VERSION, når index.html udskiftes.
-const VERSION='3dbbacfda5';
+const VERSION='f0a9c7717b';
 const CACHE='studienoter-'+VERSION;
 const FILER=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILER)).then(()=>self.skipWaiting()))});
