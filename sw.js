@@ -1,5 +1,5 @@
 // Studienoter – offline-kopi. Skift VERSION, når index.html udskiftes (byg-pwa.py gør det).
-const VERSION='46ffd72396';
+const VERSION='2a2eac79fe';
 const CACHE='studienoter-'+VERSION;
 // Drev-filerne (186 MB) gemmes kun, når brugeren beder om det i fanen Filer. Cachen overlever nye versioner.
 const DREV_CACHE='studienoter-drev-v1';
